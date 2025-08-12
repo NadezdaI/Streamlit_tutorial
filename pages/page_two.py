@@ -4,7 +4,7 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 import yfinance as yf
 
-tips = pd.read_csv('/Users/maryjones/Elbrus/Study_files/vis/tips.csv')
+tips = pd.read_csv('tips.csv')
 
 # 5
 st.subheader('Размер Общего Чека в зависимости от пола')

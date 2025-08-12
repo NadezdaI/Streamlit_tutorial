@@ -9,7 +9,7 @@ from io import BytesIO
 st.title('Учебный проект по визуализации данных')
 st.write("Статистическая выдержка предприятия питания за 2023 г.")
 
-tips = pd.read_csv('/Users/maryjones/Elbrus/Study_files/vis/tips.csv')
+tips = pd.read_csv('tips.csv')
 
 st.write(tips.head(10))
 
